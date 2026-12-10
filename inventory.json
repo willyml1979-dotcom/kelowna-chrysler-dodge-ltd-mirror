@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Chrysler Dodge Ltd",
-  "generated_at": "2026-11-18T14:59:16",
-  "vehicle_count": 145,
+  "generated_at": "2026-12-10T01:28:25",
+  "vehicle_count": 149,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -10,15 +10,15 @@
       "vin": "1FTFW1ET9DKF28809",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/dcc2f51765a8.html",
       "condition": "used",
-      "price": 19995.0,
+      "price": 18995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Chevrolet Corvette 2014 for salein Kelowna",
-      "vin": "1G1YM2D78E5105026",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/2d025dc99f14.html",
+      "name": "Jeep Compass 2017 for salein Kelowna",
+      "vin": "3C4NJDDB1HT630503",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/99b001307fc5.html",
       "condition": "used",
-      "price": 52995.0,
+      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
@@ -38,11 +38,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 2500 2018 for salein Kelowna",
+      "vin": "3C6UR5DJ5JG169300",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/574a4271b34e.html",
+      "condition": "used",
+      "price": 35995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tacoma 2018 for salein Kelowna",
+      "vin": "5TFRX5GN6JX129595",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/e6a6860dfb5c.html",
+      "condition": "used",
+      "price": 33195.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW X5 2019 for salein Kelowna",
       "vin": "5UXJU2C53KLN66701",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/5df2a2e0768a.html",
       "condition": "used",
       "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Durango 2019 for salein Kelowna",
+      "vin": "1C4RDJEGXKC738266",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/8d456fbd616e.html",
+      "condition": "used",
+      "price": 27995.0,
       "price_currency": "CAD"
     },
     {
@@ -66,23 +90,15 @@
       "vin": "3C63R3EL3KG694888",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/82a965508424.html",
       "condition": "used",
-      "price": 56995.0,
+      "price": 56890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Challenger 2020 for salein Kelowna",
-      "vin": "2C3CDZL9XLH175733",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/b6edc9dc6e65.html",
+      "name": "Jeep Gladiator 2020 for salein Kelowna",
+      "vin": "1C6HJTFG1LL145368",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/f9be117d4e21.html",
       "condition": "used",
-      "price": 97870.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Hyundai Santa Fe 2020 for salein Kelowna",
-      "vin": "5NMS23AD9LH239928",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/d1d87d876d65.html",
-      "condition": "used",
-      "price": 20870.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +106,7 @@
       "vin": "3N1CP5DV4LL541395",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/a0a10e5abef8.html",
       "condition": "used",
-      "price": 17995.0,
+      "price": 16995.0,
       "price_currency": "CAD"
     },
     {
@@ -98,7 +114,7 @@
       "vin": "WA1AAAFY9M2003214",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/1ca7b9ed75e3.html",
       "condition": "used",
-      "price": 28995.0,
+      "price": 27640.0,
       "price_currency": "CAD"
     },
     {
@@ -123,6 +139,14 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/406c19c5937c.html",
       "condition": "used",
       "price": 39870.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Charger 2022 for salein Kelowna",
+      "vin": "2C3CDXHG8NH251478",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/e86e3892b021.html",
+      "condition": "used",
+      "price": 29885.0,
       "price_currency": "CAD"
     },
     {
@@ -170,15 +194,7 @@
       "vin": "1FTEW1EP4PFC97961",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/660f1079b774.html",
       "condition": "used",
-      "price": 53870.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Hyundai Venue 2023 for salein Kelowna",
-      "vin": "KMHRC8A38PU230857",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/2f7e2c64711c.html",
-      "condition": "used",
-      "price": 19870.0,
+      "price": 53495.0,
       "price_currency": "CAD"
     },
     {
@@ -186,7 +202,7 @@
       "vin": "3C4NJDBN8PT536632",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/0762e0e0e039.html",
       "condition": "used",
-      "price": 22995.0,
+      "price": 19995.0,
       "price_currency": "CAD"
     },
     {
@@ -194,7 +210,7 @@
       "vin": "1C4RJYE6XP8784120",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/090586316bc7.html",
       "condition": "used",
-      "price": 49980.0,
+      "price": 49970.0,
       "price_currency": "CAD"
     },
     {
@@ -214,6 +230,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "BMW X5 2024 for salein Kelowna",
+      "vin": "5UX23EU03R9U26117",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/c03a85c7c20b.html",
+      "condition": "used",
+      "price": 64995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chrysler Pacifica Hybrid 2024 for salein Kelowna",
+      "vin": "2C4RC1N7XRR147648",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/42567e917d9a.html",
+      "condition": "used",
+      "price": 50995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Dodge Durango 2024 for salein Kelowna",
       "vin": "1C4SDJCT4RC150004",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/613e0ebe23af.html",
@@ -226,7 +258,23 @@
       "vin": "3FMCR9C69RRE58104",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/78eddb5de82e.html",
       "condition": "used",
-      "price": 32870.0,
+      "price": 32770.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2024 for salein Kelowna",
+      "vin": "1FTEW3LP7RKE57064",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/6e19d7af9c3a.html",
+      "condition": "used",
+      "price": 51195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2024 for salein Kelowna",
+      "vin": "1GTUUHEL8RZ316892",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/d79f0ab793c4.html",
+      "condition": "used",
+      "price": 75995.0,
       "price_currency": "CAD"
     },
     {
@@ -238,11 +286,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Grand Cherokee 2024 for salein Kelowna",
-      "vin": "1C4RJHBG2RC205313",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/87391bc1b8fd.html",
+      "name": "Jeep Grand Cherokee L 2024 for salein Kelowna",
+      "vin": "1C4RJKBG2R8577587",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/4aac5be023a6.html",
       "condition": "used",
-      "price": 42680.0,
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -251,14 +299,6 @@
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/a09360b25b49.html",
       "condition": "used",
       "price": 44845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM ProMaster Cargo Van 2024 for salein Kelowna",
-      "vin": "3C6MRVJG6RE117853",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/4d5c0aaa6b53.html",
-      "condition": "used",
-      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -294,14 +334,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Durango 2025 for salein Kelowna",
-      "vin": "1C4SDJCT6SC512209",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/b90374ce6e89.html",
-      "condition": "used",
-      "price": 44280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford F-150 2025 for salein Kelowna",
       "vin": "1FTFW6L83SFB16130",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/aeff00f820c8.html",
@@ -326,11 +358,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Wrangler 2025 for salein Kelowna",
+      "vin": "1C4PJXDG1SW554692",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/41d5ea41c204.html",
+      "condition": "used",
+      "price": 47995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sportage 2025 for salein Kelowna",
       "vin": "KNDPUCDF8S7385661",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/bdfb3075f886.html",
       "condition": "used",
       "price": 31995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks Play 2025 for salein Kelowna",
+      "vin": "3N1CP5CV2SL488244",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/e6ed2824b509.html",
+      "condition": "used",
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -574,28 +622,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Chevrolet Corvette Z51in Kelowna",
-      "vin": "1G1YM2D78E5105026",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/d15880c166dc.html",
-      "year": 2014,
-      "make": "Chevrolet",
-      "model": "Corvette",
-      "condition": "used",
-      "price": 52995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 BMW X5 Xdrive50i | M SPORT APPEARANCE PKG | NAVIGATION | PANO SUNROOF | HEATED/COOLED CUP HOLDERS + MORE!in Kelowna",
-      "vin": "5UXJU2C53KLN66701",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/4c80e6b3aec3.html",
-      "year": 2019,
-      "make": "BMW",
-      "model": "X5",
-      "condition": "used",
-      "price": 43995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 RAM 3500 Laramiein Kelowna",
       "vin": "3C63R3EL3KG694888",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/19853c8963a8.html",
@@ -603,18 +629,7 @@
       "make": "RAM",
       "model": "3500",
       "condition": "used",
-      "price": 56995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Dodge Challenger SRT Hellcat Redeye Widebody | 6.2L V8 | 27Q PKG | PLUS PKG | TECH PKG | NAV | POWER SUNROOF + MORE!in Kelowna",
-      "vin": "2C3CDZL9XLH175733",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/342381c1f3ca.html",
-      "year": 2020,
-      "make": "Dodge",
-      "model": "Challenger",
-      "condition": "used",
-      "price": 97870.0,
+      "price": 56890.0,
       "price_currency": "CAD"
     },
     {
@@ -680,7 +695,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 53870.0,
+      "price": 53495.0,
       "price_currency": "CAD"
     },
     {
@@ -691,7 +706,7 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 49980.0,
+      "price": 49970.0,
       "price_currency": "CAD"
     },
     {
@@ -724,18 +739,18 @@
       "make": "BMW",
       "model": "X5",
       "condition": "used",
-      "price": 62895.0,
+      "price": 64995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 BMW X5 ",
-      "vin": "5UX23EU03R9U26117",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/c03a85c7c20b.html",
+      "name": "2024 Chrysler Pacifica Hybrid Pinnaclein Kelowna",
+      "vin": "2C4RC1N7XRR147648",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/9e411d32a769.html",
       "year": 2024,
-      "make": "BMW",
-      "model": "X5",
+      "make": "Chrysler",
+      "model": "Pacifica Hybrid",
       "condition": "used",
-      "price": 62895.0,
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -757,18 +772,29 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 53995.0,
+      "price": 51195.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford F-150 ",
-      "vin": "1FTEW3LP7RKE57064",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/6e19d7af9c3a.html",
+      "name": "2024 GMC Sierra 1500 Denali Ultimatein Kelowna",
+      "vin": "1GTUUHEL8RZ316892",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/a89a55f1a2b8.html",
       "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 53995.0,
+      "price": 75995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Jeep Grand Cherokee L Limitedin Kelowna",
+      "vin": "1C4RJKBG2R8577587",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/e0557caaea2b.html",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "condition": "used",
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -791,17 +817,6 @@
       "model": "Rover Land Rover Discovery Dynamic Se",
       "condition": "used",
       "price": 63995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 RAM ProMaster Cargo Van CV 159\" WB HIGH ROOF | 3.6L PENTASTAR V6 | 22B PKG | CONVENIENCE PKG | BACKUP CAM | 7\" SCREEN + MOREin Kelowna",
-      "vin": "3C6MRVJG6RE117853",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/b52714447188.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "ProMaster",
-      "condition": "used",
-      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -849,17 +864,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Dodge Durango R/T | PREFERRED PACKAGE 22T | POWER LIFTGATE | REMOTE START | BLIND SPOT DETECTION + MORE!in Kelowna",
-      "vin": "1C4SDJCT6SC512209",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/252615b2c804.html",
-      "year": 2025,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 44280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Ford F-150 King Ranch | LEVEL KIT | A/T TIRES | B&O SOUND | 12 INCH SCREEN | 360 CAMERA | BLIS + MORE!in Kelowna",
       "vin": "1FTFW6L83SFB16130",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/373070e1e87d.html",
@@ -904,6 +908,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Jeep Wrangler Sport S 4 Door 4x4in Kelowna",
+      "vin": "1C4PJXDG1SW554692",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/5477dedc9e1f.html",
+      "year": 2025,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 47995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 RAM 1500 Limited Longhorn | 3.0L TWIN TURBO | MAX TOW | FLAT TOW READY | MASSAGE FRONT SEATS + MORE!in Kelowna",
       "vin": "1C6SRFHP6SN556930",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/054e97289160.html",
@@ -912,17 +927,6 @@
       "model": "1500",
       "condition": "used",
       "price": 73880.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 RAM 1500 BIG HORN SPORT CREW CAB | PREFERRED PACKAGE 21Z | 3.0L TWIN TURBO | LEVEL 2 EQUIPMENT GROUP + MORE!in Kelowna",
-      "vin": "1C6SRFFP3SN649214",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/434b0fd97b79.html",
-      "year": 2025,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 59880.0,
       "price_currency": "CAD"
     },
     {
@@ -945,6 +949,17 @@
       "model": "ProMaster",
       "condition": "used",
       "price": 54770.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota RAV4 XLE | TOP SAFETY PICK | DYNAMIC CRUISE CONTROL | SUNROOF + MOREin Kelowna",
+      "vin": "2T3R1RFV0SW540796",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/7ae30e4319ae.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
@@ -1033,6 +1048,17 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 99995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 1500 Expressin Kelowna",
+      "vin": "1C6SRFNP3TN363303",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/12cac5b1d264.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 65880.0,
       "price_currency": "CAD"
     },
     {
