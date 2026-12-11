@@ -1,7 +1,7 @@
 {
   "dealership": "Kelowna Chrysler Dodge Ltd",
-  "generated_at": "2026-12-11T00:13:15",
-  "vehicle_count": 149,
+  "generated_at": "2026-12-11T00:32:21",
+  "vehicle_count": 150,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1022,7 +1022,7 @@
       "make": "Jeep",
       "model": "Grand Wagoneer",
       "condition": "new",
-      "price": 117851.0,
+      "price": 115851.0,
       "price_currency": "CAD"
     },
     {
@@ -1033,7 +1033,7 @@
       "make": "Jeep",
       "model": "Grand Wagoneer",
       "condition": "new",
-      "price": 119095.0,
+      "price": 117095.0,
       "price_currency": "CAD"
     },
     {
@@ -1055,7 +1055,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "new",
-      "price": 99995.0,
+      "price": 97995.0,
       "price_currency": "CAD"
     },
     {
@@ -1121,7 +1121,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "new",
-      "price": 110914.0,
+      "price": 98995.0,
       "price_currency": "CAD"
     },
     {
@@ -1225,17 +1225,6 @@
     },
     {
       "name": "New 2026 RAM 3500 Limitedin Kelowna",
-      "vin": "3C63R3SLXTG212004",
-      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/new/0f72f463bfee.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 118660.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 RAM 3500 Limitedin Kelowna",
       "vin": "3C63RRRL0TG228544",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/new/0d4fec853c08.html",
       "year": 2026,
@@ -1265,6 +1254,17 @@
       "model": "1500",
       "condition": "new",
       "price": 128216.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Rebel X | TECH PKG | ADVANCED SAFETY II PKG | REBEL X PKG | BED UTILITY PKG | LEVEL 2 PKG + MOREin Kelowna",
+      "vin": "1C6SRFLP7VN554499",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/new/751454216fca.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 90813.0,
       "price_currency": "CAD"
     },
     {
@@ -1307,6 +1307,17 @@
       "model": "1500",
       "condition": "new",
       "price": 168658.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 RAM 1500 Tungstenin Kelowna",
+      "vin": "1C6SRFKP5VN644557",
+      "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/new/b13df214e946.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 114975.0,
       "price_currency": "CAD"
     },
     {
