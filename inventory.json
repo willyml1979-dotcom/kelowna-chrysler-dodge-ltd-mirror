@@ -1,6 +1,6 @@
 {
   "dealership": "Kelowna Chrysler Dodge Ltd",
-  "generated_at": "2026-12-10T03:14:39",
+  "generated_at": "2026-12-11T00:13:15",
   "vehicle_count": 149,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -250,7 +250,7 @@
       "vin": "1C4SDJCT4RC150004",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/613e0ebe23af.html",
       "condition": "used",
-      "price": 44190.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -298,7 +298,7 @@
       "vin": "1C4RJXP63RW112230",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/a09360b25b49.html",
       "condition": "used",
-      "price": 44845.0,
+      "price": 44088.0,
       "price_currency": "CAD"
     },
     {
@@ -306,7 +306,7 @@
       "vin": "JTNABAAE1RA009503",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/985297342201.html",
       "condition": "used",
-      "price": 47980.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -314,7 +314,7 @@
       "vin": "3GCUKHEL5SG331197",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/c121163def44.html",
       "condition": "used",
-      "price": 69770.0,
+      "price": 69500.0,
       "price_currency": "CAD"
     },
     {
@@ -330,7 +330,7 @@
       "vin": "2C4RC1GGXSR533005",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/80116b17ada9.html",
       "condition": "used",
-      "price": 38870.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -370,7 +370,7 @@
       "vin": "KNDPUCDF8S7385661",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/bdfb3075f886.html",
       "condition": "used",
-      "price": 31995.0,
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
@@ -426,7 +426,7 @@
       "vin": "3C4NJDBN8TT153333",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/3d04fc2bc78e.html",
       "condition": "used",
-      "price": 41995.0,
+      "price": 41295.0,
       "price_currency": "CAD"
     },
     {
@@ -442,7 +442,7 @@
       "vin": "1C6SRFKP7TN297990",
       "url": "https://willyml1979-dotcom.github.io/kelowna-chrysler-dodge-ltd-mirror/used/eb8c346a121f.html",
       "condition": "used",
-      "price": 92995.0,
+      "price": 92890.0,
       "price_currency": "CAD"
     },
     {
@@ -769,7 +769,7 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "used",
-      "price": 44190.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -813,7 +813,7 @@
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used",
-      "price": 44845.0,
+      "price": 44088.0,
       "price_currency": "CAD"
     },
     {
@@ -824,7 +824,7 @@
       "make": "Land",
       "model": "Rover Land Rover Discovery Dynamic Se",
       "condition": "used",
-      "price": 63995.0,
+      "price": 62995.0,
       "price_currency": "CAD"
     },
     {
@@ -846,7 +846,7 @@
       "make": "Toyota",
       "model": "GR Corolla",
       "condition": "used",
-      "price": 47980.0,
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -857,7 +857,7 @@
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 69770.0,
+      "price": 69500.0,
       "price_currency": "CAD"
     },
     {
@@ -879,7 +879,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 83880.0,
+      "price": 82880.0,
       "price_currency": "CAD"
     },
     {
@@ -1077,7 +1077,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 92995.0,
+      "price": 92890.0,
       "price_currency": "CAD"
     },
     {
